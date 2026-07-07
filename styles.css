@@ -1,0 +1,316 @@
+/* ===================================================
+   Charles John Reyes — Portfolio Design
+   Theme: Blue / Black / Purple
+   =================================================== */
+
+:root {
+  --black:  #0d0d14;
+  --blue:   #3b82f6;
+  --purple: #a855f7;
+  --text:   #e5e7eb;
+  --muted:  #9394a8;
+  --card:   #16161f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Makes nav-link clicks GLIDE smoothly to the section instead of jumping */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animation: elements with class "reveal" start hidden & shifted down... */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* ...then JavaScript adds "visible" when they scroll into view, sliding them up */
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: var(--black);
+  color: var(--text);
+  line-height: 1.7;
+  background-image:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.12), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(168, 85, 247, 0.12), transparent 40%);
+  background-attachment: fixed;
+}
+
+/* ---------- NAV BAR ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;
+  padding: 20px 8%;
+  position: sticky;   /* stays at the top as you scroll */
+  top: 0;
+  background: rgba(13, 13, 20, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 10;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  background: linear-gradient(90deg, var(--blue), var(--purple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none; /* removes the bullet dots */
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--purple);
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 8%;
+  flex-wrap: wrap; /* stacks on small screens */
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.eyebrow {
+  color: var(--purple);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  background: linear-gradient(90deg, var(--blue), var(--purple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 480px;
+  margin-bottom: 30px;
+}
+
+/* The "Get in touch" button */
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, var(--blue), var(--purple));
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px); /* lifts up slightly */
+  box-shadow: 0 10px 25px rgba(168, 85, 247, 0.5);
+}
+
+/* ---------- HERO IMAGE with blob behind it ---------- */
+.hero-image {
+  position: relative;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  min-width: 280px;
+}
+
+.blob {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: linear-gradient(135deg, var(--blue), var(--purple));
+  border-radius: 42% 58% 63% 37% / 41% 44% 56% 59%; /* organic blob shape */
+  filter: blur(8px);
+  opacity: 0.55;
+}
+
+.profile-pic {
+  position: relative; /* sits ON TOP of the blob */
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--black);
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.5);
+}
+
+/* ---------- STATS ROW ---------- */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  padding: 30px 8%;
+  border-top: 1px solid rgba(168, 85, 247, 0.2);
+  border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.stat-label {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ---------- CONTENT BLOCKS ---------- */
+.block {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 8%;
+}
+
+.block h2 {
+  font-size: 2rem;
+  color: var(--purple);
+  margin-bottom: 18px;
+  border-left: 4px solid var(--blue);
+  padding-left: 14px;
+}
+
+.block p {
+  margin-bottom: 14px;
+}
+
+.block ol {
+  padding-left: 22px;
+}
+
+.block li {
+  margin-bottom: 8px;
+}
+
+.block a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.block a:hover {
+  color: var(--purple);
+  text-decoration: underline;
+}
+
+/* ---------- SKILL CARDS ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  border-radius: 16px;
+  padding: 26px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--purple);
+}
+
+.card-icon {
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: var(--blue);
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ---------- CONTACT LINKS ---------- */
+.links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.links a {
+  padding: 12px 24px;
+  border: 1px solid var(--purple);
+  border-radius: 30px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.links a:hover {
+  background: linear-gradient(90deg, var(--blue), var(--purple));
+  color: white;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: var(--muted);
+  border-top: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+/* ---------- MOBILE (phones): stack things neatly ---------- */
+@media (max-width: 700px) {
+  .navbar { flex-direction: column; gap: 14px; }
+  .nav-links { gap: 18px; }
+  .hero { text-align: center; }
+  .hero h1 { font-size: 2.4rem; }
+  .subtitle { margin-left: auto; margin-right: auto; }
+}

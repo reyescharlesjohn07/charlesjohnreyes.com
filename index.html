@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charles John Reyes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ============ TOP NAV BAR ============ -->
+  <nav class="navbar">
+    <div class="logo">Charles John Reyes</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#goals">Goals</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ HERO (big intro at the top) ============ -->
+  <header class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Hello, welcome 👋</p>
+      <h1>Hey There,<br>I'm <span class="highlight">Charles</span></h1>
+      <p class="subtitle">
+        A BSIT student beginning my journey into technology —
+        curious, eager, and building my first websites from scratch.
+      </p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+
+    <div class="hero-image">
+      <!-- The decorative colored blob sits BEHIND the photo (see CSS) -->
+      <div class="blob"></div>
+      <img class="profile-pic" src="charles_profile.png" alt="Photo of Charles John Reyes">
+    </div>
+  </header>
+
+  <!-- ============ STATS ROW ============ -->
+  <section class="stats reveal">
+    <div class="stat">
+      <span class="stat-number">1st</span>
+      <span class="stat-label">Website Built</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number">100%</span>
+      <span class="stat-label">Motivated to Learn</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number">3</span>
+      <span class="stat-label">Languages (HTML, CSS, JS)</span>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="block reveal">
+    <h2>About Me</h2>
+    <p>
+      I'm a <strong>BSIT (Bachelor of Science in Information Technology)</strong>
+      student just beginning my journey into the world of technology. I'm curious,
+      eager to learn, and excited to turn ideas into real, working websites.
+    </p>
+    <p>
+      This is my very first website, and I built it <strong>myself</strong> from scratch.
+      It's the start of many projects to come!
+    </p>
+  </section>
+
+  <!-- ============ SKILLS as CARDS ============ -->
+  <section id="skills" class="block reveal">
+    <h2>What I Bring</h2>
+    <p>A mix of things I'm good at and things I'm actively learning:</p>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🥾</div>
+        <h3>Hiking</h3>
+        <p>Endurance, patience, and a love for a good challenge.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🥋</div>
+        <h3>Combat Skills</h3>
+        <p>Discipline, focus, and quick thinking under pressure.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🖥️</div>
+        <h3>Computer Skills</h3>
+        <p>Comfortable with computers and always learning more.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Web Development</h3>
+        <p>Learning HTML, CSS &amp; JavaScript to build websites.</p>
+      </div>
+    </div>
+    <p>
+      I'm starting to learn how to code as a beginner at
+      <a href="https://www.w3schools.com" target="_blank">W3Schools</a>.
+    </p>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="block reveal">
+    <h2>My Projects</h2>
+    <p>Things I've built on my journey so far:</p>
+
+    <!-- ---- FEATURED PROJECT (the big highlighted one) ---- -->
+    <div class="featured">
+      <!-- Left side: a fake browser window "preview" of the project -->
+      <div class="featured-preview">
+        <span class="featured-badge">⭐ Featured</span>
+        <div class="browser">
+          <div class="browser-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="browser-screen">
+            <p class="screen-name">Charles John Reyes</p>
+            <p class="screen-tag">My Personal Website</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right side: the project details -->
+      <div class="featured-info">
+        <h3>My Personal Website</h3>
+        <p>
+          My very first website, built completely from scratch. It features a
+          modern blue/black/purple design, smooth scroll animations, and a fully
+          responsive layout that works on phones and computers.
+        </p>
+        <!-- Small "tags" showing the technologies used -->
+        <div class="tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <div class="featured-links">
+          <a class="btn" href="#top">View Live</a>
+          <a class="btn-outline" href="https://github.com" target="_blank">View Code</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---- Smaller cards for other projects ---- -->
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">📝</div>
+        <h3>To-Do List App</h3>
+        <p>An interactive task app built with JavaScript — add, complete, and delete tasks.</p>
+        <a class="card-link" href="todo.html">Open App →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚧</div>
+        <h3>Coming Soon</h3>
+        <p>My next project is on the way. Stay tuned — more cool things are being built!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GOALS ============ -->
+  <section id="goals" class="block reveal">
+    <h2>My Goals This Year</h2>
+    <ol>
+      <li>Finish my first website</li>
+      <li>Learn CSS to make it look great</li>
+      <li>Publish it online for everyone to see</li>
+    </ol>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="block contact reveal">
+    <h2>Let's Connect</h2>
+    <p>Find me online or send me a message — I'd love to hear from you!</p>
+    <div class="links">
+      <a href="https://www.facebook.com/charlesjohnreyesuno" target="_blank">Facebook</a>
+      <a href="https://www.linkedin.com/in/charles-john-reyes-232480302" target="_blank">LinkedIn</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+      <a href="mailto:reyes.charlesjohn07@gmail.com">Email</a>
+    </div>
+  </section>
+
+  <footer>
+    <p><small>Built with HTML, CSS &amp; JavaScript by Charles John Reyes · 2026</small></p>
+  </footer>
+
+  <!-- This line CONNECTS our JavaScript file. It goes at the BOTTOM,
+       so the page content loads first, then the script runs on it. -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
