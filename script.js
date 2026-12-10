@@ -24,3 +24,21 @@ const observer = new IntersectionObserver((entries) => {
 
 // 3. Tell the observer to watch each reveal element.
 revealElements.forEach((el) => observer.observe(el));
+
+// 4. Highlight the nav link of the section you are currently viewing.
+const navLinks = document.querySelectorAll('.nav-links a');
+const sections = document.querySelectorAll('section[id]');
+
+const spy = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      navLinks.forEach((link) => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+      });
+    }
+  });
+}, {
+  rootMargin: '-40% 0px -55% 0px' // a section counts when it crosses the middle of the screen
+});
+
+sections.forEach((section) => spy.observe(section));

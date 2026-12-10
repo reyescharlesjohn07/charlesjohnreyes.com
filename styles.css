@@ -75,60 +75,106 @@ h1, h2, h3 {
   display: flex;
   justify-content: space-between; /* logo left, links right */
   align-items: center;
-  padding: 18px 8%;
+  padding: 12px 8%;
   position: sticky;   /* stays at the top as you scroll */
   top: 0;
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
+  box-shadow: 0 4px 18px rgba(20, 30, 80, 0.06);
   z-index: 10;
 }
 
+/* Thin blue → purple → magenta line along the bottom of the bar */
+.navbar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  background: linear-gradient(90deg, #2f54d6, #6d3fd6, #c026d3);
+}
+
+/* Logo = "CJ" monogram badge + name */
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-mark {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: var(--grad);
+  color: #ffffff;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  box-shadow: 0 6px 14px rgba(63, 60, 200, 0.35);
+  transition: transform 0.25s ease;
+}
+
+.logo:hover .logo-mark {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.logo-text {
   font-family: var(--serif);
   font-weight: 700;
   font-size: 1.3rem;
   letter-spacing: 0.3px;
-  background: var(--grad);
+  background: linear-gradient(90deg, var(--navy), var(--purple));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
+/* Nav links = soft pills that highlight on hover / current section */
 .nav-links {
   display: flex;
-  gap: 30px;
+  align-items: center;
+  gap: 6px;
   list-style: none; /* removes the bullet dots */
 }
 
 .nav-links a {
-  position: relative;
-  padding: 4px 0;
+  display: block;
+  padding: 9px 18px;
+  border-radius: 30px;
   color: var(--ink);
   text-decoration: none;
-  font-weight: 500;
-  font-size: 0.95rem;
-  transition: color 0.2s ease;
+  font-weight: 600;
+  font-size: 0.97rem;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease,
+              box-shadow 0.2s ease;
 }
 
-/* Elegant underline that grows on hover */
-.nav-links a::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 0;
-  height: 2px;
+.nav-links a:hover,
+.nav-links a.active {
+  background: var(--tint);
+  color: var(--purple-dark);
+}
+
+/* "Contact" stands out as a gradient button */
+.nav-links a.nav-cta,
+.nav-links a.nav-cta:hover,
+.nav-links a.nav-cta.active {
+  margin-left: 8px;
   background: var(--grad);
-  transition: width 0.25s ease;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(63, 60, 200, 0.3);
 }
 
-.nav-links a:hover {
-  color: var(--blue);
-}
-
-.nav-links a:hover::after {
-  width: 100%;
+.nav-links a.nav-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(109, 63, 214, 0.4);
 }
 
 /* ---------- PROFILE HEADER ---------- */
@@ -139,6 +185,8 @@ h1, h2, h3 {
 
 /* Deep navy → royal blue → purple banner with a subtle texture */
 .cover {
+  position: relative;
+  overflow: hidden;
   height: 240px;
   background:
     radial-gradient(circle at 12% 120%, rgba(56, 189, 248, 0.45), transparent 40%),
@@ -146,6 +194,31 @@ h1, h2, h3 {
     radial-gradient(circle at 92% 30%, rgba(255, 255, 255, 0.16), transparent 35%),
     repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0 2px, transparent 2px 22px),
     var(--grad-dark);
+}
+
+/* Decorative translucent rings on the banner */
+.cover::before,
+.cover::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cover::before {
+  width: 320px;
+  height: 320px;
+  right: 6%;
+  top: -150px;
+  border: 38px solid rgba(255, 255, 255, 0.08);
+}
+
+.cover::after {
+  width: 160px;
+  height: 160px;
+  right: 22%;
+  bottom: -70px;
+  border: 22px solid rgba(255, 255, 255, 0.1);
 }
 
 .profile-top {
@@ -173,9 +246,13 @@ h1, h2, h3 {
 }
 
 .profile-id h1 {
-  font-size: 2.4rem;
+  font-size: 2.6rem;
   line-height: 1.2;
   letter-spacing: 0.2px;
+  background: linear-gradient(90deg, #0e1a40, #3b2fb0 60%, #6d3fd6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .role {
@@ -183,6 +260,27 @@ h1, h2, h3 {
   font-size: 1.05rem;
   margin: 4px 0 14px;
 }
+
+/* Little skill chips under the role line */
+.role-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+
+.role-chips span {
+  padding: 5px 15px;
+  border-radius: 20px;
+  background: #e6ecff;
+  color: #1f3fb0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.role-chips span:nth-child(2) { background: #efe7ff; color: #5b2fc4; }
+.role-chips span:nth-child(3) { background: #fae8ff; color: #a21caf; }
 
 .meta-links {
   display: flex;
@@ -1252,13 +1350,17 @@ footer {
 
 @media (max-width: 700px) {
   .navbar { flex-direction: column; gap: 14px; }
-  .nav-links { gap: 20px; }
+  .nav-links { gap: 4px; flex-wrap: wrap; justify-content: center; }
+  .nav-links a { padding: 8px 14px; }
+  .nav-links a.nav-cta { margin-left: 0; }
+  .logo-text { font-size: 1.15rem; }
   .cover { height: 160px; }
   .profile-top { flex-direction: column; align-items: center; text-align: center; }
   .avatar { margin-top: -88px; }
   .profile-id { padding-top: 0; }
   .profile-id h1 { font-size: 1.9rem; }
   .meta-links { justify-content: center; }
+  .role-chips { justify-content: center; }
   .block { padding: 40px 24px; width: calc(100% - 32px); }
   .tool-groups { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
