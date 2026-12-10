@@ -1021,35 +1021,59 @@ h1, h2, h3 {
 }
 
 .guide-list li {
-  padding: 10px 14px;
   background: #e8f0ff;
   border-left: 4px solid #1877f2;
   border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.platform .guide-list strong {
-  font-family: 'Segoe UI', Arial, sans-serif;
-  font-size: 1rem;
+.guide-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(24, 119, 242, 0.25);
+}
+
+/* Each guide is a full-width clickable row */
+.block .guide-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
   color: var(--navy);
+  text-decoration: none;
 }
 
-.platform .guide-list small {
+.block .guide-list a:hover {
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.platform .gl-text {
+  min-width: 0;
+}
+
+.platform .gl-text b {
+  display: block;
+  color: var(--navy);
+  font-size: 1rem;
+}
+
+.platform .gl-text small {
   display: block;
   color: var(--body);
   font-size: 0.92rem;
   line-height: 1.4;
 }
 
-.platform .private-tag {
-  display: inline-block;
-  padding: 3px 14px;
+.platform .gl-pdf {
+  flex-shrink: 0;
+  padding: 4px 12px;
   border-radius: 20px;
-  background: #fff1d6;
-  color: #92400e;
+  background: #1877f2;
+  color: #ffffff;
   font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 /* --- Tools: two-column list of logo cards --- */
