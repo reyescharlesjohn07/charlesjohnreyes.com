@@ -123,11 +123,9 @@ h1, h2, h3 {
 
 /* The logo picture fills the rounded badge */
 .logo-mark {
-  width: 46px;
-  height: 46px;
+  overflow: hidden;
   padding: 0;
-  background: transparent;   /* the logo image has its own rounded shape */
-  box-shadow: 0 6px 14px rgba(63, 60, 200, 0.35);
+  background: #0d0d14;
 }
 
 .logo-mark img {
