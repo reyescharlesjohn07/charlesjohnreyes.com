@@ -22,39 +22,76 @@
     </ul>
   </nav>
 
-  <!-- ============ HERO (big intro at the top) ============ -->
-  <header class="hero">
-    <div class="hero-text">
-      <p class="eyebrow">Hello, welcome 👋</p>
-      <h1>Hey There,<br>I'm <span class="highlight">Charles</span></h1>
-      <p class="subtitle">
-        A BSIT student beginning my journey into technology —
-        curious, eager, and building my first websites from scratch.
-      </p>
-      <a class="btn" href="#contact">Get in touch</a>
-    </div>
-
-    <div class="hero-image">
-      <!-- The decorative colored blob sits BEHIND the photo (see CSS) -->
-      <div class="blob"></div>
-      <img class="profile-pic" src="charles_profile%202.jpg" alt="Photo of Charles John Reyes">
+  <!-- ============ PROFILE HEADER (cover banner + photo + name) ============ -->
+  <header class="profile-header">
+    <div class="cover"></div>
+    <div class="profile-top">
+      <img class="avatar" src="charles_profile%202.jpg" alt="Photo of Charles John Reyes">
+      <div class="profile-id">
+        <h1>Charles John Reyes</h1>
+        <p class="role">BSIT Student &middot; Aspiring Web Developer</p>
+        <ul class="meta-links">
+          <li><a href="https://www.facebook.com/charlesjohnreyesuno" target="_blank">Facebook</a></li>
+          <li><a href="https://www.linkedin.com/in/charles-john-reyes-232480302" target="_blank">LinkedIn</a></li>
+          <li><a href="https://github.com/reyescharlesjohn07" target="_blank">GitHub</a></li>
+        </ul>
+      </div>
     </div>
   </header>
 
-  <!-- ============ STATS ROW ============ -->
-  <section class="stats reveal">
-    <div class="stat">
-      <span class="stat-number">1st</span>
-      <span class="stat-label">Website Built</span>
+  <!-- ============ PROFILE BODY (sidebar | intro | featured) ============ -->
+  <section class="profile-body">
+
+    <!-- Left: contact + quick stats -->
+    <aside class="sidebar">
+      <p class="bio">
+        I am currently <strong>18 years old</strong> and will turn <strong>19 this December</strong>.
+        I hold myself to a high standard, and I am determined to
+        <strong>become wealthy before I turn 20</strong>. I intend to achieve this through
+        discipline, continuous learning, and relentless hard work.
+      </p>
+
+      <ul class="contact-list">
+        <li><span class="ci">✉️</span> <a href="mailto:reyes.charlesjohn07@gmail.com">reyes.charlesjohn07@gmail.com</a></li>
+        <li><span class="ci">🎓</span> BSIT Student</li>
+      </ul>
+      <a class="btn btn-block" href="#contact">Get in touch</a>
+
+      <div class="side-stats">
+        <div class="stat">
+          <span class="stat-number">1st</span>
+          <span class="stat-label">Website Built</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Motivated to Learn</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Languages (HTML, CSS, JS)</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Middle: big introduction card -->
+    <div class="intro-card reveal">
+      <p class="eyebrow">Hello, welcome 👋</p>
+      <h2>Hey There, I'm <span class="highlight">Charles</span></h2>
+      <p class="subtitle">
+        A BSIT student beginning my journey into technology &mdash;
+        curious, eager, and building my first websites from scratch.
+      </p>
     </div>
-    <div class="stat">
-      <span class="stat-number">100%</span>
-      <span class="stat-label">Motivated to Learn</span>
-    </div>
-    <div class="stat">
-      <span class="stat-number">3</span>
-      <span class="stat-label">Languages (HTML, CSS, JS)</span>
-    </div>
+
+    <!-- Right: featured project promo card -->
+    <aside class="promo-card reveal">
+      <p class="promo-label">FEATURED PROJECT</p>
+      <div class="promo-icon">✅</div>
+      <h3>Todo List App</h3>
+      <p>A simple, clean todo list app for keeping track of daily tasks.</p>
+      <a class="promo-btn" href="https://todo-appcharles.vercel.app/" target="_blank">View Live →</a>
+    </aside>
+
   </section>
 
   <!-- ============ ABOUT ============ -->
@@ -68,12 +105,6 @@
     <p>
       This is my very first website, and I built it <strong>myself</strong> from scratch.
       It's the start of many projects to come!
-    </p>
-    <p>
-      I am currently <strong>18 years old</strong> and will turn <strong>19 this December</strong>.
-      I hold myself to a high standard, and I am determined to
-      <strong>become wealthy before I turn 20</strong>. I intend to achieve this through
-      discipline, continuous learning, and relentless hard work.
     </p>
     <blockquote class="quote">
       “I shall either find a way or make one.”
