@@ -5,15 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Charles John Reyes</title>
+  <meta name="description" content="Charles John Reyes — BSIT student, video editor and aspiring web developer.">
   <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
+<body id="top">
 
-  <!-- ============ TOP NAV BAR ============ -->
-  <nav class="navbar">
-    <a class="logo" href="#" aria-label="Back to top">
+  <!-- NAV -->
+  <nav class="navbar wrap">
+    <a class="logo" href="#top" aria-label="Back to top">
       <span class="logo-mark"><img src="images/nav-logo.jpg" alt="Logo"></span>
       <span class="logo-text">Charles John Reyes</span>
     </a>
@@ -26,406 +30,222 @@
     </ul>
   </nav>
 
-  <!-- ============ PROFILE HEADER (cover banner + photo + name) ============ -->
-  <header class="profile-header">
-    <div class="cover"></div>
-    <div class="profile-top">
-      <img class="avatar" src="charles_profile%202.jpg" alt="Photo of Charles John Reyes">
-      <div class="profile-id">
-        <h1>Charles John Reyes</h1>
-        <p class="role">BSIT Student &middot; Aspiring Web Developer</p>
-        <div class="role-chips">
-          <span>Video Editing</span>
-          <span>Animation</span>
-          <span>AI Prompting</span>
-        </div>
-        <ul class="meta-links">
-          <li>
-            <a class="social facebook" href="https://www.facebook.com/charlesjohnreyesuno" target="_blank" rel="noopener" aria-label="Facebook">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-              Facebook
-            </a>
-          </li>
-          <li>
-            <a class="social linkedin" href="https://www.linkedin.com/in/charles-john-reyes-232480302" target="_blank" rel="noopener" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              LinkedIn
-            </a>
-          </li>
-          <li>
-            <a class="social github" href="https://github.com/reyescharlesjohn07" target="_blank" rel="noopener" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-              GitHub
-            </a>
-          </li>
-        </ul>
+  <!-- HERO -->
+  <header class="hero wrap">
+    <div class="hero-main">
+      <div class="eyebrow-line"><span class="dot"></span>BSIT Student · Aspiring Web Developer · Age 18</div>
+      <h1>Charles<br>John Reyes</h1>
+      <p class="hero-lead">I build websites, edit videos and write AI prompts — and I will become rich before I turn 20, through discipline, continuous learning and relentless hard work.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">See my projects
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a class="btn-outline" href="#contact">Get in touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.facebook.com/charlesjohnreyesuno" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</a>
+        <a href="https://www.linkedin.com/in/charles-john-reyes-232480302" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+        <a href="https://github.com/reyescharlesjohn07" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="charles_profile%202.jpg" alt="Photo of Charles John Reyes">
+      <div class="chips">
+        <span>Video Editing</span>
+        <span>Animation</span>
+        <span>AI Prompting</span>
       </div>
     </div>
   </header>
 
-  <!-- ============ PROFILE BODY (sidebar | intro | featured) ============ -->
-  <section class="profile-body">
+  <!-- STATS -->
+  <section class="wrap">
+    <div class="stats">
+      <div class="stat"><b>1st</b><span>Website built from scratch</span></div>
+      <div class="stat"><b>3</b><span>Languages: HTML, CSS, JS</span></div>
+      <div class="stat"><b>2</b><span>Facebook monetization guides</span></div>
+      <div class="stat"><b class="acc">100%</b><span>Motivated to learn</span></div>
+    </div>
+  </section>
 
-    <!-- Left: contact + quick stats -->
-    <aside class="sidebar">
-      <p class="bio">
-        I am currently <strong>18 years old</strong>.
-        I hold myself to a high standard, and <strong>I will become rich before I turn 20</strong>.
-        I intend to achieve this through discipline, continuous learning, and relentless hard work.
+  <!-- ABOUT -->
+  <section id="about" class="wrap sec reveal">
+    <div class="about">
+      <div class="label">01 — About</div>
+      <div class="about-body">
+        <h2 class="title">A BSIT student at the very start of the journey — curious, eager, and building from scratch.</h2>
+        <p>I am currently <strong>18 years old</strong> and studying <strong>Bachelor of Science in Information Technology</strong>. I hold myself to a high standard, and <strong>I will become rich before I turn 20</strong>.</p>
+        <p>This is my very first website, and I built it myself. I'm learning to code at <a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools</a>, and it's the start of many projects to come.</p>
+        <p>My greatest skill is <strong>being mentally strong</strong> and not giving up easily. I always fight for the life I want: <strong>being rich, and free to travel and hike</strong>.</p>
+        <div class="card" style="margin-top:16px">
+          <h3>Why I Will Become Rich Before Graduating or Turning 20</h3>
+          <ul class="reasons">
+            <li>I don't want to work a 9-to-5 job again and answer to a boss.</li>
+            <li>I don't want to be someone's employee who is paid the minimum wage.</li>
+            <li class="reason-final">I will because I can.</li>
+          </ul>
+          <blockquote class="quote">“I shall either find a way or make one.”</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="wrap sec reveal">
+    <div class="sec-head">
+      <div class="label">02 — What I bring</div>
+      <h2 class="title">Skills I have, and skills I'm sharpening</h2>
+    </div>
+    <div class="grid-cells">
+      <div class="cell"><div class="n">01</div><h3>Web Development</h3><p>Learning HTML, CSS &amp; JavaScript to build real websites.</p></div>
+      <div class="cell"><div class="n">02</div><h3>Video Editing</h3><p>Cutting and polishing videos for YouTube and Facebook.</p></div>
+      <div class="cell"><div class="n">03</div><h3>Animation</h3><p>Bringing stories and ideas to life through motion.</p></div>
+      <div class="cell"><div class="n">04</div><h3>AI Prompting</h3><p>Writing clear prompts to get the best results from AI tools.</p></div>
+      <div class="cell"><div class="n">05</div><h3>Computer Skills</h3><p>Comfortable with computers and always learning more.</p></div>
+      <div class="cell"><div class="n">06</div><h3>Combat Skills</h3><p>Discipline, focus, and quick thinking under pressure.</p></div>
+      <div class="cell"><div class="n">07</div><h3>Hiking</h3><p>Endurance, patience, and a love for a good challenge.</p></div>
+      <div class="cell"><div class="n">08</div><h3>Mental Strength</h3><p>Not giving up easily — my greatest skill of all.</p></div>
+    </div>
+  </section>
+
+  <!-- TOOLKIT + FACEBOOK -->
+  <section class="wrap duo reveal">
+    <div class="card">
+      <div>
+        <h3 class="big">Toolkit</h3>
+      </div>
+      <p class="card-sub">Where my content is made and where it goes live.</p>
+      <ul class="tool-list">
+        <li><span class="logo-box wide"><img src="images/youtube.png" alt="YouTube logo"></span><b>YouTube</b><span class="desc">Publishing videos</span></li>
+        <li><span class="logo-box"><img src="images/facebook.jpg" alt="Facebook logo"></span><b>Facebook</b><span class="desc">Sharing &amp; monetizing content</span></li>
+        <li><span class="logo-box"><img src="images/capcut.png" alt="CapCut logo"></span><b>CapCut</b><span class="desc">Manual editing</span></li>
+        <li><span class="logo-box"><img src="images/premiere.png" alt="Adobe Premiere logo"></span><b>Premiere</b><span class="desc">Video editing</span></li>
+        <li><span class="logo-box dark"><img src="images/claude.jpg" alt="Claude logo"></span><b>Claude</b><span class="desc">AI prompting</span></li>
+        <li><span class="logo-box"><img src="images/elevenlabs.png" alt="ElevenLabs logo"></span><b>ElevenLabs</b><span class="desc">Voice script generator</span></li>
+        <li><span class="logo-box"><img src="images/google-flow.jpg" alt="Google Flow logo"></span><b>Google Flow</b><span class="desc">Video generation</span></li>
+        <li><span class="logo-box"><img src="images/picsart.jpg" alt="Picsart logo"></span><b>Picsart</b><span class="desc">Photos editing</span></li>
+      </ul>
+    </div>
+
+    <div class="card fb-card">
+      <div class="k">My Facebook Journey</div>
+      <h3>I manage and monetize Facebook pages. Here's what I've learned.</h3>
+      <p class="fb-journey">
+        I stayed consistent on Facebook for <strong>three months straight</strong>, and I failed
+        <strong>more than 13 pages</strong> along the way. All I felt was burnout and tiredness. I spent
+        hours editing a single video just to gain 100 views, and every time a page failed or ran into
+        errors, I started a new one. I almost quit, but my <strong>desire to earn money and gain
+        knowledge was far stronger</strong> than giving up on what I had started. Today, I'm building
+        real momentum from everything I learned, and I now know how to start and what works. That is why
+        I created these guides, for myself and for anyone I want to teach.
       </p>
-
-      <ul class="contact-list">
+      <a class="journey-file" href="guides/My_Journey.txt" download="My_Journey.txt">My Journey (.txt) &darr;</a>
+      <p class="fb-note">Both guides are password-protected — <a href="#contact">message me</a> for the password, then open one:</p>
+      <ul class="guide-list">
         <li>
-          <span class="cl-label">Email</span>
-          <a href="mailto:reyes.charlesjohn07@gmail.com">reyes.charlesjohn07@gmail.com</a>
+          <a href="guides/Charles_MoneTips.pdf" target="_blank" rel="noopener">
+            <span class="gl-text"><b>Charles_MoneTips</b><small>How content monetization &amp; RPM work</small></span>
+            <span class="gl-pdf">LOCKED PDF ↗</span>
+          </a>
         </li>
         <li>
-          <span class="cl-label">Education</span>
-          <span class="cl-value">Bachelor of Science in Information Technology</span>
+          <a href="guides/Charles_TIPS_FB.pdf" target="_blank" rel="noopener">
+            <span class="gl-text"><b>Charles_TIPS/FB</b><small>Smart posting &amp; anti-violation tips</small></span>
+            <span class="gl-pdf">LOCKED PDF ↗</span>
+          </a>
         </li>
       </ul>
-      <a class="btn btn-block" href="#contact">Get in touch</a>
-
-      <div class="side-stats">
-        <div class="stat">
-          <span class="stat-number">1st</span>
-          <span class="stat-label">Website Built</span>
-        </div>
-        <div class="stat">
-          <span class="stat-number">100%</span>
-          <span class="stat-label">Motivated to Learn</span>
-        </div>
-        <div class="stat">
-          <span class="stat-number">3</span>
-          <span class="stat-label">Languages (HTML, CSS, JS)</span>
-        </div>
-      </div>
-    </aside>
-
-    <!-- Middle: big introduction card -->
-    <div class="intro-card reveal">
-      <p class="eyebrow">Welcome</p>
-      <h2>Hey There, I'm <span class="highlight">Charles</span></h2>
-      <p class="subtitle">
-        A BSIT student beginning my journey into technology &mdash;
-        curious, eager, and building my first websites from scratch.
-      </p>
-    </div>
-
-    <!-- Right: featured project promo card -->
-    <aside class="promo-card reveal">
-      <p class="promo-label">PROJECTS CREATED</p>
-      <div class="promo-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
-      </div>
-      <h3>Todo List App</h3>
-      <p>A simple, clean todo list app for keeping track of daily tasks.</p>
-      <a class="promo-btn" href="https://todo-appcharles.vercel.app/" target="_blank">View Live →</a>
-    </aside>
-
-  </section>
-
-  <!-- ============ ABOUT ============ -->
-  <section id="about" class="block reveal">
-    <h2>About Me</h2>
-    <p>
-      I'm a <strong>BSIT (Bachelor of Science in Information Technology)</strong>
-      student just beginning my journey into the world of technology. I'm curious,
-      eager to learn, and excited to turn ideas into real, working websites.
-    </p>
-    <p>
-      This is my very first website, and I built it <strong>myself</strong> from scratch.
-      It's the start of many projects to come!
-    </p>
-    <p>
-      I'm starting to learn how to code as a beginner at
-      <a href="https://www.w3schools.com" target="_blank">W3Schools</a>.
-    </p>
-    <p>
-      My greatest skill is being <strong>mentally strong</strong> and not giving up easily.
-      I always fight for the life that I want, which is <strong>becoming rich and free to travel and hike</strong>.
-    </p>
-
-    <h3 class="reasons-title">Why I Will Become Rich Before Graduating or Turning 20</h3>
-    <ul class="reasons">
-      <li>I don't want to work a 9-to-5 job again and answer to a boss.</li>
-      <li>I don't want to be someone's employee who is paid the minimum wage.</li>
-      <li class="reason-final">I will because I can.</li>
-    </ul>
-
-    <blockquote class="quote">
-      “I shall either find a way or make one.”
-    </blockquote>
-  </section>
-
-  <!-- ============ SKILLS as CARDS ============ -->
-  <section id="skills" class="block reveal">
-    <h2>What I Bring</h2>
-    <p>A mix of things I'm good at and things I'm actively learning:</p>
-    <div class="cards">
-      <div class="card">
-        <div class="card-icon">🥾</div>
-        <h3>Hiking</h3>
-        <p>Endurance, patience, and a love for a good challenge.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🥋</div>
-        <h3>Combat Skills</h3>
-        <p>Discipline, focus, and quick thinking under pressure.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🖥️</div>
-        <h3>Computer Skills</h3>
-        <p>Comfortable with computers and always learning more.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🌐</div>
-        <h3>Web Development</h3>
-        <p>Learning HTML, CSS &amp; JavaScript to build websites.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🎬</div>
-        <h3>Video Editing</h3>
-        <p>Cutting and polishing videos for YouTube and Facebook.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">✨</div>
-        <h3>Animation</h3>
-        <p>Bringing stories and ideas to life through motion.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🤖</div>
-        <h3>AI Prompting</h3>
-        <p>Writing clear prompts to get the best results from AI tools.</p>
-      </div>
-    </div>
-
-    <div class="tool-groups">
-
-      <!-- Platforms: real logos on clean white tiles -->
-      <div class="tool-group">
-        <h3>Platforms I Use</h3>
-        <p class="tg-sub">Where my videos and content go live.</p>
-        <div class="platforms">
-          <div class="platform yt">
-            <span class="logo-box wide"><img src="images/youtube.png" alt="YouTube logo"></span>
-            <div><strong>YouTube</strong><span>Publishing videos</span></div>
-          </div>
-          <div class="platform fb">
-            <span class="logo-box"><img src="images/facebook.jpg" alt="Facebook logo"></span>
-            <div>
-              <strong>Facebook</strong>
-              <span>Sharing content</span>
-              <h4 class="fb-journey-title">My Facebook Journey</h4>
-              <p class="fb-journey">
-                I stayed consistent on Facebook for <strong>three months straight</strong>, and I failed
-                <strong>more than 13 pages</strong> along the way. All I felt was burnout and tiredness. I spent
-                hours editing a single video just to gain 100 views, and every time a page failed or ran into
-                errors, I started a new one. I almost quit, but my <strong>desire to earn money and gain
-                knowledge was far stronger</strong> than giving up on what I had started. Today, I'm building
-                real momentum from everything I learned, and I now know how to start and what works. That is why
-                I created these guides, for myself and for anyone I want to teach.
-              </p>
-              <a class="journey-file" href="guides/My_Journey.txt" download="My_Journey.txt">My Journey (.txt) &darr;</a>
-              <p class="fb-note">Both guides are password-protected, so <a href="#contact">message me</a> to get the password, then tap a guide to open it:</p>
-              <ul class="guide-list">
-                <li>
-                  <a href="guides/Charles_MoneTips.pdf" target="_blank" rel="noopener">
-                    <span class="gl-text">
-                      <b>Charles_MoneTips</b>
-                      <small>How content monetization &amp; RPM work</small>
-                    </span>
-                    <span class="gl-pdf">LOCKED PDF ↗</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="guides/Charles_TIPS_FB.pdf" target="_blank" rel="noopener">
-                    <span class="gl-text">
-                      <b>Charles_TIPS/FB</b>
-                      <small>Smart posting &amp; anti-violation tips for Facebook pages</small>
-                    </span>
-                    <span class="gl-pdf">LOCKED PDF ↗</span>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tools: real app logos + what I use each for -->
-      <div class="tool-group">
-        <h3>Tools I Use</h3>
-        <p class="tg-sub">My creative toolkit for editing and content.</p>
-        <ul class="tools">
-          <li>
-            <span class="logo-box"><img src="images/capcut.png" alt="CapCut logo"></span>
-            <div><strong>CapCut</strong><span>Manual editing</span></div>
-          </li>
-          <li>
-            <span class="logo-box"><img src="images/premiere.png" alt="Adobe Premiere logo"></span>
-            <div><strong>Premiere</strong><span>Video editing</span></div>
-          </li>
-          <li>
-            <span class="logo-box dark"><img src="images/claude.jpg" alt="Claude logo"></span>
-            <div><strong>Claude</strong><span>AI prompting</span></div>
-          </li>
-          <li>
-            <span class="logo-box"><img src="images/elevenlabs.png" alt="ElevenLabs logo"></span>
-            <div><strong>ElevenLabs</strong><span>Voice script generator</span></div>
-          </li>
-          <li>
-            <span class="logo-box"><img src="images/google-flow.jpg" alt="Google Flow logo"></span>
-            <div><strong>Google Flow</strong><span>Video generation</span></div>
-          </li>
-          <li>
-            <span class="logo-box"><img src="images/picsart.jpg" alt="Picsart logo"></span>
-            <div><strong>Picsart</strong><span>Photos editing</span></div>
-          </li>
-        </ul>
-      </div>
-
-    </div>
-
-    <h3 class="reasons-title">Skills I Will Be Developing in 2027</h3>
-    <div class="cards">
-      <div class="card">
-        <div class="card-icon">📈</div>
-        <h3>Trading</h3>
-        <p>Learning the markets and building a disciplined approach to trading.</p>
-        <span class="soon-tag">2027</span>
-      </div>
-      <div class="card">
-        <div class="card-icon">🎥</div>
-        <h3>Better Video Making</h3>
-        <p>Improving my editing, storytelling, and overall video quality.</p>
-        <span class="soon-tag">2027</span>
-      </div>
-      <div class="card">
-        <div class="card-icon">💰</div>
-        <h3>Making Money Online</h3>
-        <p>Picking up more skills and strategies to earn income online.</p>
-        <span class="soon-tag">2027</span>
-      </div>
     </div>
   </section>
 
-  <!-- ============ PROJECTS ============ -->
-  <section id="projects" class="block reveal">
-    <h2>My Projects</h2>
-    <p>Things I've built on my journey so far:</p>
+  <!-- PROJECTS -->
+  <section id="projects" class="wrap sec reveal">
+    <div class="sec-head">
+      <div class="label">03 — Projects</div>
+      <h2 class="title">Things I've built so far</h2>
+    </div>
 
-    <!-- ---- FEATURED PROJECT (the big highlighted one) ---- -->
     <div class="featured">
-      <!-- Left side: a fake browser window "preview" of the project -->
-      <div class="featured-preview">
-        <span class="featured-badge">Featured</span>
-        <div class="browser">
-          <div class="browser-bar">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-          </div>
-          <div class="browser-screen">
-            <p class="screen-name">Charles John Reyes</p>
-            <p class="screen-tag">My Personal Website</p>
-          </div>
+      <div class="featured-preview" aria-hidden="true">
+        <div class="browser-bar"><span></span><span></span><span></span></div>
+        <div class="browser-screen">
+          <div class="bs-bar"></div>
+          <div class="bs-name">Charles<br>John Reyes</div>
+          <div class="bs-line" style="width:80%"></div>
+          <div class="bs-line" style="width:60%"></div>
         </div>
       </div>
-
-      <!-- Right side: the project details -->
       <div class="featured-info">
+        <span class="pill-badge">Featured</span>
         <h3>My Personal Website</h3>
-        <p>
-          My very first website, built completely from scratch. It features a
-          modern blue/black/purple design, smooth scroll animations, and a fully
-          responsive layout that works on phones and computers.
-        </p>
-        <!-- Small "tags" showing the technologies used -->
-        <div class="tags">
-          <span>HTML</span>
-          <span>CSS</span>
-          <span>JavaScript</span>
-        </div>
+        <p>My very first website, built completely from scratch — with smooth scroll animations and a fully responsive layout that works on phones and computers.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
         <div class="featured-links">
-          <a class="btn" href="#top">View Live</a>
-          <a class="btn-outline" href="https://github.com" target="_blank">View Code</a>
+          <a class="btn light" href="#top">View live</a>
+          <a class="btn-outline" href="https://github.com/reyescharlesjohn07" target="_blank" rel="noopener">View code</a>
         </div>
       </div>
     </div>
 
-    <!-- ---- Smaller cards for other projects ---- -->
-    <div class="cards">
-      <div class="card">
-        <div class="card-icon">✅</div>
+    <div class="mini-row">
+      <a class="mini" href="https://todo-appcharles.vercel.app/" target="_blank" rel="noopener">
+        <span class="k">Web app</span>
         <h3>Todo List App</h3>
         <p>A simple, clean todo list app for keeping track of daily tasks.</p>
-        <a class="card-link" href="https://todo-appcharles.vercel.app/" target="_blank">View Live →</a>
-      </div>
-      <div class="card">
-        <div class="card-icon">🚧</div>
-        <h3>Coming Soon</h3>
-        <p>My next project is on the way. Stay tuned — more cool things are being built!</p>
+        <span class="go">View live →</span>
+      </a>
+      <div class="mini dashed">
+        <span class="k">In progress</span>
+        <h3>Coming soon</h3>
+        <p>My next project is on the way. Stay tuned — more is being built.</p>
       </div>
     </div>
   </section>
 
-  <!-- ============ GOALS ============ -->
-  <section id="goals" class="block reveal">
-    <h2>My Goals for 2027</h2>
-    <ol>
-      <li>Keep improving more</li>
-      <li>Earn money online</li>
-      <li>Upscale my skills</li>
-    </ol>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section id="contact" class="block contact reveal">
-    <h2>Let's Connect</h2>
-    <p>Find me online or send me a message — I'd love to hear from you!</p>
-    <div class="contact-grid">
-      <a class="contact-card" href="mailto:reyes.charlesjohn07@gmail.com">
-        <span class="cc-icon email">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-        </span>
-        <span class="cc-text"><strong>Email</strong><small>reyes.charlesjohn07@gmail.com</small></span>
-        <span class="cc-arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="contact-card" href="https://www.facebook.com/charlesjohnreyesuno" target="_blank" rel="noopener">
-        <span class="cc-icon facebook">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-        </span>
-        <span class="cc-text"><strong>Facebook</strong><small>Send me a message</small></span>
-        <span class="cc-arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="contact-card" href="https://www.linkedin.com/in/charles-john-reyes-232480302" target="_blank" rel="noopener">
-        <span class="cc-icon linkedin">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        </span>
-        <span class="cc-text"><strong>LinkedIn</strong><small>Let's connect professionally</small></span>
-        <span class="cc-arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="contact-card" href="https://github.com/reyescharlesjohn07" target="_blank" rel="noopener">
-        <span class="cc-icon github">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-        </span>
-        <span class="cc-text"><strong>GitHub</strong><small>See my code</small></span>
-        <span class="cc-arrow" aria-hidden="true">→</span>
-      </a>
+  <!-- GOALS -->
+  <section id="goals" class="wrap sec reveal">
+    <div class="sec-head">
+      <div class="label">04 — The 2027 plan</div>
+      <h2 class="title">Keep improving. Earn online. Upscale my skills.</h2>
+    </div>
+    <div class="goal-grid">
+      <div class="goal"><div class="top"><span>01</span><span>2027</span></div><h3>Keep improving more</h3><p>Getting a little better every single day.</p></div>
+      <div class="goal"><div class="top"><span>02</span><span>2027</span></div><h3>Earn money online</h3><p>Turning my skills into real online income.</p></div>
+      <div class="goal"><div class="top"><span>03</span><span>2027</span></div><h3>Upscale my skills</h3><p>Leveling up what I already know and learning more.</p></div>
     </div>
 
-    <a class="btn contact-cta" href="mailto:reyes.charlesjohn07@gmail.com">Send Me an Email</a>
+    <h3 class="sub-title">Skills I will be developing in 2027</h3>
+    <div class="goal-grid">
+      <div class="goal"><div class="top"><span>01</span><span>2027</span></div><h3>Trading</h3><p>Learning the markets and building a disciplined approach to trading.</p></div>
+      <div class="goal"><div class="top"><span>02</span><span>2027</span></div><h3>Better Video Making</h3><p>Improving my editing, storytelling, and overall video quality.</p></div>
+      <div class="goal"><div class="top"><span>03</span><span>2027</span></div><h3>Making Money Online</h3><p>Picking up more skills and strategies to earn income online.</p></div>
+    </div>
   </section>
 
-  <footer>
-    <p><small>Built with HTML, CSS &amp; JavaScript by Charles John Reyes · 2026</small></p>
+  <!-- CONTACT -->
+  <section id="contact" class="wrap sec reveal">
+    <div class="contact-box">
+      <div class="contact-head">
+        <div class="label">05 — Let's connect</div>
+        <h2>Have an idea?<br>Let's talk.</h2>
+        <a class="mail" href="mailto:reyes.charlesjohn07@gmail.com">reyes.charlesjohn07@gmail.com</a>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://www.facebook.com/charlesjohnreyesuno" target="_blank" rel="noopener"><span class="t"><b>Facebook</b><small>Send me a message</small></span><span aria-hidden="true">↗</span></a>
+        <a class="contact-card" href="https://www.linkedin.com/in/charles-john-reyes-232480302" target="_blank" rel="noopener"><span class="t"><b>LinkedIn</b><small>Connect professionally</small></span><span aria-hidden="true">↗</span></a>
+        <a class="contact-card" href="https://github.com/reyescharlesjohn07" target="_blank" rel="noopener"><span class="t"><b>GitHub</b><small>See my code</small></span><span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <span>Built with HTML, CSS &amp; JavaScript by Charles John Reyes · 2026</span>
+    <a href="#top">Back to top ↑</a>
   </footer>
 
-  <!-- This line CONNECTS our JavaScript file. It goes at the BOTTOM,
-       so the page content loads first, then the script runs on it. -->
   <script src="script.js"></script>
-
 </body>
 
 </html>
