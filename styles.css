@@ -883,8 +883,8 @@ h1, h2, h3 {
 /* ---------- PLATFORMS & TOOLS ---------- */
 .tool-groups {
   display: grid;
-  grid-template-columns: 1fr 1.3fr;
-  gap: 22px;
+  grid-template-columns: 1fr;       /* Platforms and Tools each get the full width */
+  gap: 24px;
   margin: 8px 0 26px;
   align-items: stretch;
 }
@@ -952,8 +952,9 @@ h1, h2, h3 {
 /* --- Platforms: white tiles with a brand-colored edge --- */
 .platforms {
   display: flex;
-  flex-direction: column;
-  gap: 14px;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 18px;
   flex: 1;
 }
 
@@ -1002,22 +1003,36 @@ h1, h2, h3 {
 }
 
 /* --- Facebook tile: my guides --- */
+/* Facebook tile is the big one: twice as wide as YouTube */
+.platform.yt { flex: 1; }
 .platform.fb {
+  flex: 2.2;
   align-items: flex-start;
+  padding: 24px 26px;
+}
+
+.platform.fb .logo-box {
+  width: 84px;
+  height: 84px;
+  border-radius: 18px;
+}
+
+.platform.fb strong {
+  font-size: 1.6rem;
 }
 
 .block .fb-note {
-  margin: 12px 0 10px;
-  font-size: 1rem;
-  line-height: 1.6;
+  margin: 12px 0 16px;
+  font-size: 1.1rem;
+  line-height: 1.7;
   color: var(--body);
 }
 
 .guide-list {
   list-style: none;
   display: grid;
-  gap: 8px;
-  margin-bottom: 12px;
+  grid-template-columns: repeat(2, 1fr);   /* the two guides sit side by side */
+  gap: 14px;
 }
 
 .guide-list li {
@@ -1035,10 +1050,12 @@ h1, h2, h3 {
 /* Each guide is a full-width clickable row */
 .block .guide-list a {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
-  padding: 10px 14px;
+  height: 100%;
+  padding: 16px 18px;
   color: var(--navy);
   text-decoration: none;
 }
@@ -1055,23 +1072,25 @@ h1, h2, h3 {
 .platform .gl-text b {
   display: block;
   color: var(--navy);
-  font-size: 1rem;
+  font-size: 1.15rem;
 }
 
 .platform .gl-text small {
   display: block;
   color: var(--body);
-  font-size: 0.92rem;
-  line-height: 1.4;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
-.platform .gl-pdf {
+/* Badge text must be white and readable (specificity beats the generic span rule) */
+.platform .guide-list .gl-pdf {
+  display: inline-block;
   flex-shrink: 0;
-  padding: 4px 12px;
+  padding: 5px 14px;
   border-radius: 20px;
   background: #1877f2;
   color: #ffffff;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -1080,7 +1099,7 @@ h1, h2, h3 {
 .tools {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);   /* wide box: three tools per row */
   gap: 14px;
 }
 
@@ -1436,6 +1455,8 @@ footer {
 /* ---------- MOBILE (phones/tablets): stack things neatly ---------- */
 @media (max-width: 900px) {
   .profile-body { grid-template-columns: 1fr; }
+  .platforms { flex-direction: column; }
+  .tools { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 700px) {
@@ -1455,6 +1476,8 @@ footer {
   .tool-groups { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
   .tools { grid-template-columns: 1fr; }
+  .guide-list { grid-template-columns: 1fr; }
+  .platform.fb { flex-wrap: wrap; }
   .intro-card { padding: 28px; }
   .intro-card h2 { font-size: 2rem; }
   .quote { font-size: 1.6rem; }
