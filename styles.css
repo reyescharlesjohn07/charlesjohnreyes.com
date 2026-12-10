@@ -952,7 +952,7 @@ h1, h2, h3 {
 /* --- Platforms: white tiles with a brand-colored edge --- */
 .platforms {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;   /* YouTube bar on top, big Facebook tile below at full width */
   align-items: stretch;
   gap: 18px;
   flex: 1;
@@ -1003,10 +1003,19 @@ h1, h2, h3 {
 }
 
 /* --- Facebook tile: my guides --- */
+/* Let grid/flex children shrink instead of overflowing the panel */
+.tool-groups > *,
+.platforms > *,
+.platform > div,
+.tools li,
+.tools li > div {
+  min-width: 0;
+}
+
 /* Facebook tile is the big one: twice as wide as YouTube */
-.platform.yt { flex: 1; }
+.platform.yt { flex: none; }
 .platform.fb {
-  flex: 2.2;
+  flex: none;
   align-items: flex-start;
   padding: 24px 26px;
 }
@@ -1043,7 +1052,13 @@ h1, h2, h3 {
   line-height: 1.8;
 }
 
-.block .fb-journey strong {
+/* Bold phrases must stay inline and the same size as the paragraph text */
+.platform .fb-journey strong,
+.platform.fb .fb-journey strong {
+  display: inline;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
   color: var(--navy);
 }
 
@@ -1057,8 +1072,12 @@ h1, h2, h3 {
 .guide-list {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);   /* the two guides sit side by side */
+  grid-template-columns: repeat(2, minmax(0, 1fr));   /* the two guides sit side by side */
   gap: 14px;
+}
+
+.guide-list > li {
+  min-width: 0;
 }
 
 .guide-list li {
