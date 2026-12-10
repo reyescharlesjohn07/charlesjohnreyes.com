@@ -1021,6 +1021,32 @@ h1, h2, h3 {
   font-size: 1.6rem;
 }
 
+/* Journey paragraph inside the Facebook tile */
+.platform .fb-journey-title {
+  margin: 16px 0 8px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #1248b8;
+}
+
+.block .fb-journey {
+  margin: 0 0 6px;
+  padding: 14px 18px;
+  border-left: 4px solid var(--purple);
+  border-radius: 0 12px 12px 0;
+  background: var(--tint);
+  color: #1f2a44;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.block .fb-journey strong {
+  color: var(--navy);
+}
+
 .block .fb-note {
   margin: 12px 0 16px;
   font-size: 1.1rem;
