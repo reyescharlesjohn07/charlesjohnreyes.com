@@ -1001,6 +1001,57 @@ h1, h2, h3 {
   font-size: 1rem;
 }
 
+/* --- Facebook tile: my guides --- */
+.platform.fb {
+  align-items: flex-start;
+}
+
+.block .fb-note {
+  margin: 12px 0 10px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--body);
+}
+
+.guide-list {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.guide-list li {
+  padding: 10px 14px;
+  background: #e8f0ff;
+  border-left: 4px solid #1877f2;
+  border-radius: 10px;
+}
+
+.platform .guide-list strong {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 1rem;
+  color: var(--navy);
+}
+
+.platform .guide-list small {
+  display: block;
+  color: var(--body);
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.platform .private-tag {
+  display: inline-block;
+  padding: 3px 14px;
+  border-radius: 20px;
+  background: #fff1d6;
+  color: #92400e;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
 /* --- Tools: two-column list of logo cards --- */
 .tools {
   list-style: none;
