@@ -700,31 +700,160 @@ h1, h2, h3 {
 /* ---------- PLATFORMS & TOOLS ---------- */
 .tool-groups {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: 1fr 1.3fr;
   gap: 22px;
   margin: 8px 0 26px;
+  align-items: stretch;
 }
 
 .tool-group {
-  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(160deg, #ffffff 55%, var(--tint));
   border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 22px 26px;
+  border-top: 5px solid var(--blue);
+  border-radius: 18px;
+  padding: 26px;
   box-shadow: var(--shadow);
 }
 
+.tool-group:nth-child(2) {
+  border-top-color: var(--purple);
+}
+
 .tool-group h3 {
-  font-size: 1.1rem;
-  margin-bottom: 4px;
+  font-size: 1.35rem;
+  margin-bottom: 2px;
 }
 
-.tool-group .tags {
-  margin: 12px 0 0;
-}
-
-.tags small {
-  font-weight: 500;
+.block .tg-sub {
   color: var(--muted);
+  font-size: 0.98rem;
+  margin-bottom: 18px;
+}
+
+/* --- Logo box: holds each real logo in a clean rounded frame --- */
+.logo-box {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+}
+
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* app icons fill the frame */
+  display: block;
+}
+
+.logo-box.dark {
+  background: #000000;      /* Claude's logo has a black backdrop */
+}
+
+.logo-box.wide {
+  width: 120px;
+  background: #f8f8f8;
+}
+
+.logo-box.wide img {
+  object-fit: contain;      /* wide wordmark logos keep their shape */
+}
+
+/* --- Platforms: white tiles with a brand-colored edge --- */
+.platforms {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.platform {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 20px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--blue);
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(20, 30, 80, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.platform:hover {
+  transform: translateY(-3px);
+}
+
+.platform.yt { border-left-color: #ef4444; }
+.platform.fb { border-left-color: #1877f2; }
+
+.platform .logo-box {
+  width: 64px;
+  height: 64px;
+}
+
+.platform .logo-box.wide {
+  width: 120px;
+}
+
+.platform strong {
+  display: block;
+  font-family: var(--serif);
+  color: var(--ink);
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+
+.platform span:not(.logo-box) {
+  display: block;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* --- Tools: two-column list of logo cards --- */
+.tools {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.tools li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.tools li:hover {
+  transform: translateY(-3px);
+  border-color: var(--purple);
+}
+
+.tools strong {
+  display: block;
+  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.tools span:not(.logo-box) {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.3;
 }
 
 /* ---------- FEATURED PROJECT ---------- */
@@ -944,6 +1073,8 @@ footer {
   .profile-id h1 { font-size: 1.9rem; }
   .meta-links { justify-content: center; }
   .block { padding: 40px 24px; width: calc(100% - 32px); }
+  .tool-groups { grid-template-columns: 1fr; }
+  .tools { grid-template-columns: 1fr; }
   .intro-card { padding: 28px; }
   .intro-card h2 { font-size: 2rem; }
   .quote { font-size: 1.6rem; }
