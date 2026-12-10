@@ -54,8 +54,15 @@ html {
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
   background-color: var(--bg);
-  color: var(--body);
-  line-height: 1.7;
+  color: #243049;
+  font-size: 1.06rem;
+  line-height: 1.75;
+  /* Soft colored glows in the corners so the page isn't flat grey */
+  background-image:
+    radial-gradient(circle at 0% 0%,   rgba(47, 84, 214, 0.12), transparent 35%),
+    radial-gradient(circle at 100% 35%, rgba(109, 63, 214, 0.12), transparent 35%),
+    radial-gradient(circle at 0% 85%,  rgba(192, 38, 211, 0.08), transparent 35%);
+  background-attachment: fixed;
 }
 
 h1, h2, h3 {
@@ -134,7 +141,9 @@ h1, h2, h3 {
 .cover {
   height: 240px;
   background:
-    radial-gradient(circle at 85% 20%, rgba(255, 255, 255, 0.12), transparent 40%),
+    radial-gradient(circle at 12% 120%, rgba(56, 189, 248, 0.45), transparent 40%),
+    radial-gradient(circle at 60% -20%, rgba(192, 38, 211, 0.45), transparent 45%),
+    radial-gradient(circle at 92% 30%, rgba(255, 255, 255, 0.16), transparent 35%),
     repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0 2px, transparent 2px 22px),
     var(--grad-dark);
 }
@@ -241,7 +250,7 @@ h1, h2, h3 {
 /* ---------- PROFILE BODY (3 columns) ---------- */
 .profile-body {
   display: grid;
-  grid-template-columns: 280px 1fr 260px;
+  grid-template-columns: 310px 1fr 260px;
   gap: 28px;
   max-width: 1100px;
   margin: 0 auto;
@@ -258,18 +267,29 @@ h1, h2, h3 {
   margin-bottom: 10px;
 }
 
-/* Left sidebar */
+/* Left sidebar — a white card with a colored top edge */
+.sidebar {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--purple);
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: var(--shadow);
+}
+
 .bio {
   margin-bottom: 22px;
   padding-bottom: 22px;
   border-bottom: 1px solid var(--line);
-  color: var(--body);
-  font-size: 1rem;
-  line-height: 1.75;
+  color: #1f2a44;
+  font-size: 1.12rem;
+  line-height: 1.85;
+  letter-spacing: 0.1px;
 }
 
 .bio strong {
-  color: var(--ink);
+  color: var(--navy);
+  font-weight: 700;
 }
 
 .contact-list {
@@ -294,12 +314,12 @@ h1, h2, h3 {
 
 .cl-value {
   color: var(--ink);
-  font-size: 0.95rem;
+  font-size: 1.02rem;
 }
 
 .contact-list a {
   color: var(--link);
-  font-size: 0.95rem;
+  font-size: 1.02rem;
   font-weight: 600;
   text-decoration: none;
 }
@@ -335,9 +355,12 @@ h1, h2, h3 {
   color: var(--blue);
 }
 
+.stat:nth-child(2) .stat-number { color: var(--purple); }
+.stat:nth-child(3) .stat-number { color: #a21caf; }
+
 .stat-label {
-  color: var(--muted);
-  font-size: 0.92rem;
+  color: #3a465f;
+  font-size: 1rem;
 }
 
 /* Middle intro card — deep navy with white text */
@@ -347,6 +370,38 @@ h1, h2, h3 {
   background: var(--grad-dark);
   color: #e6eaff;
   box-shadow: 0 16px 40px rgba(14, 26, 64, 0.28);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative glowing circles in the corner of the intro card */
+.intro-card::before,
+.intro-card::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.intro-card::before {
+  width: 280px;
+  height: 280px;
+  right: -90px;
+  top: -90px;
+  background: radial-gradient(circle, rgba(167, 139, 250, 0.5), transparent 70%);
+}
+
+.intro-card::after {
+  width: 220px;
+  height: 220px;
+  left: -70px;
+  bottom: -90px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.4), transparent 70%);
+}
+
+.intro-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .intro-card .eyebrow {
@@ -369,8 +424,8 @@ h1, h2, h3 {
 }
 
 .subtitle {
-  color: #d9def5;
-  font-size: 1.15rem;
+  color: #e3e8ff;
+  font-size: 1.3rem;
   line-height: 1.8;
 }
 
@@ -416,7 +471,7 @@ h1, h2, h3 {
 }
 
 .promo-card p {
-  font-size: 0.95rem;
+  font-size: 1.02rem;
   color: #eef0ff;
 }
 
@@ -457,31 +512,90 @@ h1, h2, h3 {
 }
 
 /* ---------- CONTENT BLOCKS ---------- */
+/* Each section is its own white panel with a gradient top edge */
 .block {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 64px 8%;
+  position: relative;
+  overflow: hidden;
+  max-width: 940px;
+  width: calc(100% - 48px);
+  margin: 32px auto;
+  padding: 52px 48px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 90px;   /* keeps headings clear of the sticky nav */
+}
+
+.block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, #2f54d6, #6d3fd6, #c026d3);
 }
 
 .block h2 {
   font-size: 2.1rem;
-  margin-bottom: 20px;
-  padding-left: 16px;
-  border-left: 4px solid var(--purple);
+  margin-bottom: 26px;
+}
+
+/* Short gradient underline beneath every section title */
+.block h2::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 4px;
+  background: var(--grad);
 }
 
 .block p {
-  margin-bottom: 14px;
-  font-size: 1.05rem;
+  margin-bottom: 16px;
+  font-size: 1.15rem;
+  line-height: 1.85;
 }
 
 .block p strong {
   color: var(--ink);
 }
 
+/* Goals: numbered gradient badges instead of plain digits */
 .block ol {
-  padding-left: 24px;
-  font-size: 1.05rem;
+  list-style: none;
+  counter-reset: goal;
+  font-size: 1.1rem;
+}
+
+.block ol li {
+  counter-increment: goal;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+  padding: 14px 18px;
+  background: var(--tint);
+  border-radius: 14px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.block ol li::before {
+  content: counter(goal);
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--grad);
+  color: #ffffff;
+  font-family: var(--serif);
+  font-weight: 700;
 }
 
 .block li {
@@ -522,19 +636,29 @@ h1, h2, h3 {
   margin: 26px 0;
 }
 
+/* Each card gets its own accent color (--c) and matching soft tint */
 .card {
+  --c: #2f54d6;
+  --c-tint: #e6ecff;
   background: var(--white);
   border: 1px solid var(--line);
+  border-top: 5px solid var(--c);
   border-radius: 16px;
   padding: 26px;
   box-shadow: var(--shadow);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.card:nth-child(6n+2) { --c: #6d3fd6; --c-tint: #efe7ff; }
+.card:nth-child(6n+3) { --c: #0891b2; --c-tint: #dff6fb; }
+.card:nth-child(6n+4) { --c: #c026d3; --c-tint: #fae8ff; }
+.card:nth-child(6n+5) { --c: #d97706; --c-tint: #fff1d6; }
+.card:nth-child(6n+6) { --c: #4338ca; --c-tint: #e8e8ff; }
+
 .card:hover {
   transform: translateY(-6px);
-  border-color: var(--purple);
-  box-shadow: 0 16px 34px rgba(63, 60, 200, 0.15);
+  border-color: var(--c);
+  box-shadow: 0 16px 34px rgba(20, 30, 80, 0.16);
 }
 
 /* Emoji sits inside a soft tinted tile for a cleaner look */
@@ -547,7 +671,7 @@ h1, h2, h3 {
   font-size: 1.7rem;
   margin-bottom: 16px;
   border-radius: 14px;
-  background: var(--tint);
+  background: var(--c-tint);
 }
 
 .card h3 {
@@ -556,8 +680,9 @@ h1, h2, h3 {
 }
 
 .block .card p {
-  color: var(--muted);
-  font-size: 0.97rem;
+  color: #3a465f;
+  font-size: 1.02rem;
+  line-height: 1.7;
 }
 
 .card-link {
@@ -681,8 +806,8 @@ h1, h2, h3 {
 }
 
 .block .featured-info p {
-  color: var(--body);
-  font-size: 1rem;
+  color: #243049;
+  font-size: 1.08rem;
 }
 
 .tags {
@@ -700,6 +825,12 @@ h1, h2, h3 {
   background: var(--tint);
   color: var(--link);
 }
+
+/* Tags cycle through dark-on-light color pairs (all easy to read) */
+.tags span:nth-child(5n+2) { background: #efe7ff; color: #5b2fc4; }
+.tags span:nth-child(5n+3) { background: #dff6fb; color: #0e7490; }
+.tags span:nth-child(5n+4) { background: #fae8ff; color: #a21caf; }
+.tags span:nth-child(5n+5) { background: #fff1d6; color: #b45309; }
 
 .featured-links {
   display: flex;
@@ -757,6 +888,38 @@ h1, h2, h3 {
   text-decoration: none;
 }
 
+/* Contact section: dark gradient panel with white text */
+.block.contact {
+  background: var(--grad-dark);
+  border: none;
+  color: #e6eaff;
+}
+
+.block.contact h2 {
+  color: #ffffff;
+}
+
+.block.contact h2::after {
+  background: linear-gradient(90deg, #9fb8ff, #d2b6ff);
+}
+
+.block.contact p {
+  color: #dfe4fb;
+}
+
+.block.contact .links a {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+}
+
+.block.contact .links a:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--navy);
+  text-decoration: none;
+}
+
 /* ---------- FOOTER ---------- */
 footer {
   margin-top: 40px;
@@ -780,6 +943,7 @@ footer {
   .profile-id { padding-top: 0; }
   .profile-id h1 { font-size: 1.9rem; }
   .meta-links { justify-content: center; }
+  .block { padding: 40px 24px; width: calc(100% - 32px); }
   .intro-card { padding: 28px; }
   .intro-card h2 { font-size: 2rem; }
   .quote { font-size: 1.6rem; }
