@@ -572,6 +572,36 @@ h1, h2, h3 {
   color: var(--link-hover);
 }
 
+/* ---------- PLATFORMS & TOOLS ---------- */
+.tool-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin: 8px 0 26px;
+}
+
+.tool-group {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px 26px;
+  box-shadow: var(--shadow);
+}
+
+.tool-group h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.tool-group .tags {
+  margin: 12px 0 0;
+}
+
+.tags small {
+  font-weight: 500;
+  color: var(--muted);
+}
+
 /* ---------- FEATURED PROJECT ---------- */
 .featured {
   display: grid;
