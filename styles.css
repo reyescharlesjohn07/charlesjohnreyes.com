@@ -613,6 +613,61 @@ h1, h2, h3 {
   text-decoration: underline;
 }
 
+/* ---------- REASONS LIST (About Me) ---------- */
+.reasons-title {
+  margin: 28px 0 14px;
+  font-size: 1.4rem;
+  color: var(--navy);
+}
+
+.block .reasons {
+  list-style: none;
+  padding: 0;
+}
+
+.block .reasons li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+  padding: 16px 20px;
+  background: var(--tint);
+  border-left: 5px solid var(--purple);
+  border-radius: 12px;
+  color: var(--ink);
+  font-size: 1.12rem;
+  font-weight: 500;
+}
+
+/* Gradient check badge */
+.block .reasons li::before {
+  content: "✓";
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--grad);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Small "2027" pill on upcoming-skill cards */
+.soon-tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 3px 14px;
+  border-radius: 20px;
+  background: var(--c-tint);
+  color: var(--ink);
+  border: 1px solid var(--c);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
 /* ---------- QUOTE ---------- */
 .quote {
   margin: 28px 0 0;
