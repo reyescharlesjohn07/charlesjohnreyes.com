@@ -639,6 +639,21 @@ h1, h2, h3 {
   font-weight: 500;
 }
 
+/* The closing line stands out: solid gradient with white bold text */
+.block .reasons li.reason-final {
+  background: var(--grad);
+  border-left-color: var(--navy);
+  color: #ffffff;
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.block .reasons li.reason-final::before {
+  background: #ffffff;
+  color: var(--purple);
+}
+
 /* Gradient check badge */
 .block .reasons li::before {
   content: "✓";
@@ -1104,6 +1119,123 @@ h1, h2, h3 {
   text-decoration: none;
 }
 
+/* Decorative glows inside the contact panel */
+.block.contact::after {
+  content: "";
+  position: absolute;
+  right: -80px;
+  bottom: -120px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(167, 139, 250, 0.45), transparent 70%);
+  pointer-events: none;
+}
+
+.block.contact > * {
+  position: relative;
+  z-index: 1;
+}
+
+.block.contact h2 {
+  font-size: 2.4rem;
+}
+
+/* Contact cards: icon + title + detail + arrow */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 26px 0 30px;
+}
+
+.block.contact .contact-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  color: #ffffff;
+  text-decoration: none;
+  backdrop-filter: blur(4px);
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.block.contact .contact-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 14px 28px rgba(5, 10, 40, 0.35);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.cc-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.cc-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.cc-icon.email    svg { fill: #6d3fd6; }
+.cc-icon.facebook svg { fill: #1877f2; }
+.cc-icon.linkedin svg { fill: #0a66c2; }
+.cc-icon.github   svg { fill: #24292f; }
+
+.cc-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.cc-text strong {
+  display: block;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+.cc-text small {
+  display: block;
+  color: #dfe4fb;
+  font-size: 0.92rem;
+  overflow-wrap: anywhere;
+}
+
+.cc-arrow {
+  font-size: 1.4rem;
+  color: #c7d2ff;
+  transition: transform 0.2s ease;
+}
+
+.block.contact .contact-card:hover .cc-arrow {
+  transform: translateX(5px);
+  color: #ffffff;
+}
+
+/* Big call-to-action button (white so it pops on the dark panel) */
+.block.contact .contact-cta {
+  background: #ffffff;
+  color: var(--navy);
+  padding: 15px 38px;
+  font-size: 1.05rem;
+  box-shadow: 0 10px 24px rgba(5, 10, 40, 0.35);
+}
+
+.block.contact .contact-cta:hover {
+  background: #eef0ff;
+  color: var(--navy);
+  text-decoration: none;
+}
+
 /* ---------- FOOTER ---------- */
 footer {
   margin-top: 40px;
@@ -1129,6 +1261,7 @@ footer {
   .meta-links { justify-content: center; }
   .block { padding: 40px 24px; width: calc(100% - 32px); }
   .tool-groups { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
   .tools { grid-template-columns: 1fr; }
   .intro-card { padding: 28px; }
   .intro-card h2 { font-size: 2rem; }
